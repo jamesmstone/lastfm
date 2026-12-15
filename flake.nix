@@ -42,7 +42,7 @@
           version = "0.1.0";
           inherit src;
 
-          vendorHash = "sha256-sgDI6KHLv+HDo861fQ2eIqWOsIMA+WBfcomaj7SJFvQ=";
+          vendorHash = "sha256-jCIw9nv/+P2cQZzCoMlLWBuDqjBMsjoKNxgnvIqVx+4=";
 
           # go-sqlite3 compiles FTS5 out unless it is asked for, and the
           # database exposes full-text search over the track, album and artist
